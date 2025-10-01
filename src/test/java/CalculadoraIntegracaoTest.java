@@ -40,6 +40,14 @@ public class CalculadoraIntegracaoTest {
         assertEquals(2, historico.getNumeroDeOperacoes(), "Deveriam haver 2 operações registradas");
         assertEquals("20 - 10 = 10", historico.getUltimaOperacao(), "A última operação registrada está incorreta");
     }
+    @Test
+    void testeMultiplicacao() {
+        // Ação
+        int resultado = calculadora.multiplicacao(2,4);
 
+        // Verificação
+        assertEquals(8, resultado, "deu ruim");
+        assertEquals("2 * 4 = 8", historico.getUltimaOperacao(), "deu pau no histórico");
+    }
 
 }
